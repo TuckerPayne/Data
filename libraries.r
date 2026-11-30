@@ -3,6 +3,7 @@ library(vdemdata) #Vdem
 library(WDI) #World Development Indicators; World Bank
 library(peacesciencer) #Political science/peace studies tools
 library(imfweo)
+library(wid)
 
 # Data Management
 library(tidyverse) # Primary package for data management
